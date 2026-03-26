@@ -1,0 +1,1 @@
+Queria poner de fondo de las celdas la imagen charlas 1 (que la hice con opacidad del logo) pero no lo he conseguido y lo he visto complicado por ahora
